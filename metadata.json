@@ -1,0 +1,6 @@
+{
+  "name": "Golden Crust",
+  "description": "Tabiiy xamirturushda pishirilgan hunarmand sourdough nonlari onlayn do'koni — Golden Crust.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
